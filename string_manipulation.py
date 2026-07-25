@@ -9,7 +9,7 @@
 # Replaces every space in the sentence with a hyphen (-) and prints the modified string.
 # Ensure that each output is clearly labeled (for example, “Uppercase:”, “Reversed:”, etc.).
 #
-#
+
 def COUNT_vowels(INPUT_sentence):
    
     vowels = "aeiou"

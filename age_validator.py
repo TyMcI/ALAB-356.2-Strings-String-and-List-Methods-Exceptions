@@ -10,6 +10,7 @@
 #    - Uses try/except to catch the exception if the age is invalid, printing the error message.
 #    - If no exception is raised, prints a message indicating that the age is accepted.
 #
+#
 
 def validate_age(age):
 

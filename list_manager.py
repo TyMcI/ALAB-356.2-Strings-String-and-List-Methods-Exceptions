@@ -15,7 +15,7 @@
 #   - Catch an IndexError if the user provides an invalid index for removal.
 #
 # 4. Display clear error messages for any exceptions without terminating the program abruptly.
-
+#
 
 LIST_of_intergers = [56,87,43,77,12,15]
 
