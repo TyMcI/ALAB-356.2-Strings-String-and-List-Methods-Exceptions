@@ -12,29 +12,31 @@
 #
 #
 
-def validate_age(age):
+def VALIDATE_age(age):
 
 # calculate if user can center bar and drink
     if (age < 0 or age > 120):
-        raise ValueError("INVALID age was entered. Your Age= ", age) 
+        raise ValueError("   VALIDATE_age: INVALID age was entered. Your Age= ", age) 
     else:
         return True
  
 
        
+VALID_Selection = False     # Assume End_user will enter an incorrect selection
+    
+while not VALID_Selection:
 
-age = (int(input(" Please enter age: ")))
+    try:
+        age = (int(input(" Please enter an age between 0 and 120 (inclusive): ")))
+        VALIDATE_age(age)
+        print("\nVALID age was entered. Your Age= ", age)
+        break
+    except ValueError:
+        print("  Invalid age was entered. Your Age= ", age)
 
-
-try:
-    validate_age(age)
-    print("\nVALID age was entered. Your Age= ", age)
-except ValueError:
-    print("  Invalid age was entered. Your Age= ", age)
-
-except Exception as e:
-    # Catches all exceptions except SystemExit, KeyboardInterrupt, GeneratorExit
-    print(f"   An error occurred: {e}")
-    print()
+    except Exception as e:
+        # Catches all exceptions except SystemExit, KeyboardInterrupt, GeneratorExit
+        print(f"   An error occurred: {e}")
+        print()
 
 print()
