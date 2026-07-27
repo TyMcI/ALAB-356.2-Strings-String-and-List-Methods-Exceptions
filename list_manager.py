@@ -35,29 +35,27 @@ def ADD_number(LIST_of_intergers):
                               
         except Exception as e:
             # Catches all exceptions except SystemExit, KeyboardInterrupt, GeneratorExit
-            print(f"An error occurred: {e}")
+            print(f"  ADD_number: An error occurred: {e}")
            
-
-       
-        
-            
-
-
-        # print("valid_selection.: ", VALID_Selection)
 
                 
 def REMOVE_number(LIST_of_intergers):
     VALID_Selection = False     # Assume End_user will enter an incorrect selection
     
     while not VALID_Selection:
-        index = (int(input("Enter interger to REMOVE to the list: "))) 
-
+        
         try:
+            index = (int(input("Enter index of number to REMOVE to the list: "))) 
             LIST_of_intergers.pop(index)
             VALID_Selection = True
-            break
+
+            print("[",LIST_of_intergers[index], "] at index", index, "was removed")
         except IndexError:
-            print("   INVALID index: , Enter a number between > ")
+            print("   INVALID index: , Enter a valid index number ")
+
+        except Exception as e:
+            # Catches all exceptions except SystemExit, KeyboardInterrupt, GeneratorExit
+            print(f"  REMOVE_number: An error occurred: {e}")
 
 
 def DISPLAY_list (LIST_of_intergers):
@@ -112,7 +110,7 @@ def USR_menu():
                     print("    [", MENU_selection, "]Invalid menu selection, Enter a number between [1-4]>")
                    
             except ValueError:
-                print("    Invalid non numeric selection, Enter an interger between [1-4] ")
+                print("   USR_menu: Invalid non numeric selection, Enter an interger between [1-4] ")
                         
 #
 #
